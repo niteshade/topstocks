@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -7,7 +7,7 @@
       "price": 337.76,
       "change": "+2.75%",
       "changePositive": true,
-      "marketCap": 4908390023168,
+      "marketCap": 4970151673856,
       "rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "price": 282.49,
       "change": "+0.92%",
       "changePositive": true,
-      "marketCap": 3472931946496,
+      "marketCap": 3567226978304,
       "rank": 2
     },
     {
@@ -25,17 +25,8 @@
       "price": 278.61,
       "change": "+1.21%",
       "changePositive": true,
-      "marketCap": 3425231175680,
+      "marketCap": 3514485702656,
       "rank": 3
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp.",
-      "price": 141.22,
-      "change": "+2.50%",
-      "changePositive": true,
-      "marketCap": 3389279961088,
-      "rank": 4
     },
     {
       "ticker": "MSFT",
@@ -43,7 +34,16 @@
       "price": 452.15,
       "change": "+2.95%",
       "changePositive": true,
-      "marketCap": 3357753737216,
+      "marketCap": 3406840987648,
+      "rank": 4
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "price": 141.22,
+      "change": "+2.50%",
+      "changePositive": true,
+      "marketCap": 3394560065536,
       "rank": 5
     },
     {
@@ -52,7 +52,7 @@
       "price": 264.38,
       "change": "+1.91%",
       "changePositive": true,
-      "marketCap": 2858777575424,
+      "marketCap": 2915438166016,
       "rank": 6
     },
     {
@@ -61,7 +61,7 @@
       "price": 391.05,
       "change": "+0.51%",
       "changePositive": true,
-      "marketCap": 1870773878784,
+      "marketCap": 1912585977856,
       "rank": 7
     },
     {
@@ -70,7 +70,7 @@
       "price": 712.46,
       "change": "+1.23%",
       "changePositive": true,
-      "marketCap": 1821219618816,
+      "marketCap": 1846858612736,
       "rank": 8
     },
     {
@@ -79,17 +79,8 @@
       "price": 393.33,
       "change": "+4.60%",
       "changePositive": true,
-      "marketCap": 1554738315264,
+      "marketCap": 1547662917632,
       "rank": 9
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway (B)",
-      "price": 576.17,
-      "change": "+1.69%",
-      "changePositive": true,
-      "marketCap": 1224084291584,
-      "rank": 10
     },
     {
       "ticker": "BRK-A",
@@ -97,7 +88,16 @@
       "price": 863237.0,
       "change": "+1.49%",
       "changePositive": true,
-      "marketCap": 1222642237440,
+      "marketCap": 1230134706176,
+      "rank": 10
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway (B)",
+      "price": 576.17,
+      "change": "+1.69%",
+      "changePositive": true,
+      "marketCap": 1227419811840,
       "rank": 11
     },
     {
@@ -106,7 +106,7 @@
       "price": 1315.0,
       "change": "-0.75%",
       "changePositive": false,
-      "marketCap": 1171329646592,
+      "marketCap": 1170857525248,
       "rank": 12
     }
   ]
