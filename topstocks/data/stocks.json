@@ -4,8 +4,8 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 337.76,
-      "change": "+2.75%",
+      "price": 342.01,
+      "change": "+1.26%",
       "changePositive": true,
       "marketCap": 4970151673856,
       "rank": 1
@@ -13,8 +13,8 @@
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. (Class A)",
-      "price": 282.49,
-      "change": "+0.92%",
+      "price": 290.16,
+      "change": "+2.72%",
       "changePositive": true,
       "marketCap": 3567226978304,
       "rank": 2
@@ -22,8 +22,8 @@
     {
       "ticker": "GOOG",
       "name": "Alphabet Inc. (Class C)",
-      "price": 278.61,
-      "change": "+1.21%",
+      "price": 285.87,
+      "change": "+2.61%",
       "changePositive": true,
       "marketCap": 3514485702656,
       "rank": 3
@@ -31,8 +31,8 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft Corp.",
-      "price": 452.15,
-      "change": "+2.95%",
+      "price": 458.76,
+      "change": "+1.46%",
       "changePositive": true,
       "marketCap": 3406840987648,
       "rank": 4
@@ -40,8 +40,8 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corp.",
-      "price": 141.22,
-      "change": "+2.50%",
+      "price": 141.44,
+      "change": "+0.16%",
       "changePositive": true,
       "marketCap": 3394560065536,
       "rank": 5
@@ -49,8 +49,8 @@
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc.",
-      "price": 264.38,
-      "change": "+1.91%",
+      "price": 269.62,
+      "change": "+1.98%",
       "changePositive": true,
       "marketCap": 2915438166016,
       "rank": 6
@@ -58,8 +58,8 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 391.05,
-      "change": "+0.51%",
+      "price": 399.79,
+      "change": "+2.42%",
       "changePositive": true,
       "marketCap": 1912585977856,
       "rank": 7
@@ -67,8 +67,8 @@
     {
       "ticker": "META",
       "name": "Meta Platforms Inc.",
-      "price": 712.46,
-      "change": "+1.23%",
+      "price": 722.49,
+      "change": "+1.41%",
       "changePositive": true,
       "marketCap": 1846858612736,
       "rank": 8
@@ -76,17 +76,17 @@
     {
       "ticker": "TSLA",
       "name": "Tesla Inc.",
-      "price": 393.33,
-      "change": "+4.60%",
-      "changePositive": true,
+      "price": 391.54,
+      "change": "-0.46%",
+      "changePositive": false,
       "marketCap": 1547662917632,
       "rank": 9
     },
     {
       "ticker": "BRK-A",
       "name": "Berkshire Hathaway (A)",
-      "price": 863237.0,
-      "change": "+1.49%",
+      "price": 868527.0,
+      "change": "+0.61%",
       "changePositive": true,
       "marketCap": 1230134706176,
       "rank": 10
@@ -94,8 +94,8 @@
     {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway (B)",
-      "price": 576.17,
-      "change": "+1.69%",
+      "price": 577.74,
+      "change": "+0.27%",
       "changePositive": true,
       "marketCap": 1227419811840,
       "rank": 11
@@ -103,8 +103,8 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly & Co.",
-      "price": 1315.0,
-      "change": "-0.75%",
+      "price": 1314.47,
+      "change": "-0.04%",
       "changePositive": false,
       "marketCap": 1170857525248,
       "rank": 12
