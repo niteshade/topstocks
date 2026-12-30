@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -7,7 +7,7 @@
       "price": 343.76,
       "change": "-0.55%",
       "changePositive": false,
-      "marketCap": 4995582787584,
+      "marketCap": 4990351441920,
       "rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "price": 290.16,
       "change": "-0.94%",
       "changePositive": false,
-      "marketCap": 3567226978304,
+      "marketCap": 3510551445504,
       "rank": 2
     },
     {
@@ -25,7 +25,7 @@
       "price": 285.76,
       "change": "-1.19%",
       "changePositive": false,
-      "marketCap": 3513133563904,
+      "marketCap": 3463834501120,
       "rank": 3
     },
     {
@@ -34,7 +34,7 @@
       "price": 463.73,
       "change": "-0.62%",
       "changePositive": false,
-      "marketCap": 3443749289984,
+      "marketCap": 3429713575936,
       "rank": 4
     },
     {
@@ -43,7 +43,7 @@
       "price": 141.85,
       "change": "+0.01%",
       "changePositive": true,
-      "marketCap": 3404400164864,
+      "marketCap": 3362640101376,
       "rank": 5
     },
     {
@@ -52,7 +52,7 @@
       "price": 274.04,
       "change": "-0.06%",
       "changePositive": false,
-      "marketCap": 2963232522240,
+      "marketCap": 2962691457024,
       "rank": 6
     },
     {
@@ -61,7 +61,7 @@
       "price": 404.12,
       "change": "+1.44%",
       "changePositive": true,
-      "marketCap": 1933300596736,
+      "marketCap": 1903926968320,
       "rank": 7
     },
     {
@@ -70,7 +70,7 @@
       "price": 729.11,
       "change": "-1.06%",
       "changePositive": false,
-      "marketCap": 1863780925440,
+      "marketCap": 1845785001984,
       "rank": 8
     },
     {
@@ -79,17 +79,8 @@
       "price": 385.83,
       "change": "-1.95%",
       "changePositive": false,
-      "marketCap": 1525092581376,
+      "marketCap": 1518807678976,
       "rank": 9
-    },
-    {
-      "ticker": "BRK-A",
-      "name": "Berkshire Hathaway (A)",
-      "price": 884805.0,
-      "change": "+0.32%",
-      "changePositive": true,
-      "marketCap": 1253190008832,
-      "rank": 10
     },
     {
       "ticker": "BRK-B",
@@ -97,7 +88,16 @@
       "price": 589.19,
       "change": "+0.23%",
       "changePositive": true,
-      "marketCap": 1251745464320,
+      "marketCap": 1255335919616,
+      "rank": 10
+    },
+    {
+      "ticker": "BRK-A",
+      "name": "Berkshire Hathaway (A)",
+      "price": 884805.0,
+      "change": "+0.32%",
+      "changePositive": true,
+      "marketCap": 1253572476928,
       "rank": 11
     },
     {
@@ -106,7 +106,7 @@
       "price": 1346.24,
       "change": "-0.26%",
       "changePositive": false,
-      "marketCap": 1199156625408,
+      "marketCap": 1202853249024,
       "rank": 12
     }
   ]
