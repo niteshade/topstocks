@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stocks": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 343.76,
-      "change": "-0.55%",
+      "price": 339.98,
+      "change": "-1.00%",
       "changePositive": false,
-      "marketCap": 4990351441920,
+      "marketCap": 4940651560960,
       "rank": 1
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. (Class A)",
-      "price": 290.16,
-      "change": "-0.94%",
+      "price": 282.05,
+      "change": "-1.23%",
       "changePositive": false,
-      "marketCap": 3510551445504,
+      "marketCap": 3467522342912,
       "rank": 2
-    },
-    {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc. (Class C)",
-      "price": 285.76,
-      "change": "-1.19%",
-      "changePositive": false,
-      "marketCap": 3463834501120,
-      "rank": 3
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corp.",
-      "price": 463.73,
-      "change": "-0.62%",
+      "price": 462.17,
+      "change": "+0.07%",
+      "changePositive": true,
+      "marketCap": 3432164360192,
+      "rank": 3
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. (Class C)",
+      "price": 278.39,
+      "change": "-1.19%",
       "changePositive": false,
-      "marketCap": 3429713575936,
+      "marketCap": 3422526636032,
       "rank": 4
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corp.",
-      "price": 141.85,
-      "change": "+0.01%",
-      "changePositive": true,
-      "marketCap": 3362640101376,
+      "price": 136.67,
+      "change": "-2.46%",
+      "changePositive": false,
+      "marketCap": 3280079945728,
       "rank": 5
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc.",
-      "price": 274.04,
-      "change": "-0.06%",
+      "price": 271.84,
+      "change": "-0.78%",
       "changePositive": false,
-      "marketCap": 2962691457024,
+      "marketCap": 2939443478528,
       "rank": 6
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 404.12,
-      "change": "+1.44%",
-      "changePositive": true,
-      "marketCap": 1903926968320,
+      "price": 393.69,
+      "change": "-1.08%",
+      "changePositive": false,
+      "marketCap": 1883403714560,
       "rank": 7
     },
     {
       "ticker": "META",
       "name": "Meta Platforms Inc.",
-      "price": 729.11,
-      "change": "-1.06%",
+      "price": 705.19,
+      "change": "-2.34%",
       "changePositive": false,
-      "marketCap": 1845785001984,
+      "marketCap": 1802635706368,
       "rank": 8
     },
     {
       "ticker": "TSLA",
       "name": "Tesla Inc.",
-      "price": 385.83,
-      "change": "-1.95%",
-      "changePositive": false,
-      "marketCap": 1518807678976,
+      "price": 387.54,
+      "change": "+0.86%",
+      "changePositive": true,
+      "marketCap": 1531851833344,
       "rank": 9
     },
     {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway (B)",
-      "price": 589.19,
-      "change": "+0.23%",
+      "price": 591.36,
+      "change": "+0.08%",
       "changePositive": true,
-      "marketCap": 1255335919616,
+      "marketCap": 1256355659776,
       "rank": 10
     },
     {
       "ticker": "BRK-A",
       "name": "Berkshire Hathaway (A)",
-      "price": 884805.0,
-      "change": "+0.32%",
+      "price": 886260.0,
+      "change": "+0.13%",
       "changePositive": true,
-      "marketCap": 1253572476928,
+      "marketCap": 1255250853888,
       "rank": 11
     },
     {
       "ticker": "LLY",
       "name": "Eli Lilly & Co.",
-      "price": 1346.24,
-      "change": "-0.26%",
+      "price": 1339.25,
+      "change": "-0.82%",
       "changePositive": false,
-      "marketCap": 1202853249024,
+      "marketCap": 1192930312192,
       "rank": 12
     }
   ]
